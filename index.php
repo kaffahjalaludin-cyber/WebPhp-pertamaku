@@ -99,7 +99,7 @@
 <!-- AUDIO BACKGROUND -->
 
 <audio autoplay loop id="bgMusic">
-    <source src="audio/bgm ba.ogg" type="audio/mp3">
+    <source src="bgm ba.ogg" type="audio/mp3">
 </audio>
 
 <!-- Navbar -->
